@@ -181,7 +181,7 @@ h2 {
   height: 300px;
   width: 55%;
 
-  background-image: url("/projet-tim.html/assets/img/carte_avertissement.webp");
+  background-image: url("./projet-tim.html/assets/img/carte_avertissement.webp");
   background-size: cover;
   background-position: center;
 }
